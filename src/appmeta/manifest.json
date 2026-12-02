@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "io.github.deepshift-dev.nightlog",
+  "name": "Night Log",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "description": "Tap when you wake in the night; see in the morning how many times and when.",
+  "author": "DeepShift-Dev",
+  "heap_size_kib": 176
+}

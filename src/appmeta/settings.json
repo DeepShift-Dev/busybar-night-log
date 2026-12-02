@@ -1,0 +1,250 @@
+{
+  "format_version": 1,
+  "version": 5,
+  "fields": {
+    "bedtime": {
+      "type": "enum",
+      "label": "Bedtime",
+      "description": "The left end of the night line. Left open in the evening, the app starts the night by itself from two hours before this.",
+      "default": "2230",
+      "options": [
+        {
+          "value": "2000",
+          "label": "8:00 PM"
+        },
+        {
+          "value": "2015",
+          "label": "8:15 PM"
+        },
+        {
+          "value": "2030",
+          "label": "8:30 PM"
+        },
+        {
+          "value": "2045",
+          "label": "8:45 PM"
+        },
+        {
+          "value": "2100",
+          "label": "9:00 PM"
+        },
+        {
+          "value": "2115",
+          "label": "9:15 PM"
+        },
+        {
+          "value": "2130",
+          "label": "9:30 PM"
+        },
+        {
+          "value": "2145",
+          "label": "9:45 PM"
+        },
+        {
+          "value": "2200",
+          "label": "10:00 PM"
+        },
+        {
+          "value": "2215",
+          "label": "10:15 PM"
+        },
+        {
+          "value": "2230",
+          "label": "10:30 PM"
+        },
+        {
+          "value": "2245",
+          "label": "10:45 PM"
+        },
+        {
+          "value": "2300",
+          "label": "11:00 PM"
+        },
+        {
+          "value": "2315",
+          "label": "11:15 PM"
+        },
+        {
+          "value": "2330",
+          "label": "11:30 PM"
+        },
+        {
+          "value": "2345",
+          "label": "11:45 PM"
+        },
+        {
+          "value": "0000",
+          "label": "12:00 AM"
+        },
+        {
+          "value": "0015",
+          "label": "12:15 AM"
+        },
+        {
+          "value": "0030",
+          "label": "12:30 AM"
+        },
+        {
+          "value": "0045",
+          "label": "12:45 AM"
+        },
+        {
+          "value": "0100",
+          "label": "1:00 AM"
+        }
+      ]
+    },
+    "wake": {
+      "type": "enum",
+      "label": "Wake time",
+      "description": "Where the night line ends.",
+      "default": "0630",
+      "options": [
+        {
+          "value": "0430",
+          "label": "4:30 AM"
+        },
+        {
+          "value": "0445",
+          "label": "4:45 AM"
+        },
+        {
+          "value": "0500",
+          "label": "5:00 AM"
+        },
+        {
+          "value": "0515",
+          "label": "5:15 AM"
+        },
+        {
+          "value": "0530",
+          "label": "5:30 AM"
+        },
+        {
+          "value": "0545",
+          "label": "5:45 AM"
+        },
+        {
+          "value": "0600",
+          "label": "6:00 AM"
+        },
+        {
+          "value": "0615",
+          "label": "6:15 AM"
+        },
+        {
+          "value": "0630",
+          "label": "6:30 AM"
+        },
+        {
+          "value": "0645",
+          "label": "6:45 AM"
+        },
+        {
+          "value": "0700",
+          "label": "7:00 AM"
+        },
+        {
+          "value": "0715",
+          "label": "7:15 AM"
+        },
+        {
+          "value": "0730",
+          "label": "7:30 AM"
+        },
+        {
+          "value": "0745",
+          "label": "7:45 AM"
+        },
+        {
+          "value": "0800",
+          "label": "8:00 AM"
+        },
+        {
+          "value": "0815",
+          "label": "8:15 AM"
+        },
+        {
+          "value": "0830",
+          "label": "8:30 AM"
+        },
+        {
+          "value": "0845",
+          "label": "8:45 AM"
+        },
+        {
+          "value": "0900",
+          "label": "9:00 AM"
+        },
+        {
+          "value": "0915",
+          "label": "9:15 AM"
+        },
+        {
+          "value": "0930",
+          "label": "9:30 AM"
+        }
+      ]
+    },
+    "show": {
+      "type": "enum",
+      "label": "At night",
+      "description": "Line: the night line alone. Clock too: a small clock above it. Nothing: dark until you press or turn the wheel.",
+      "default": "line",
+      "options": [
+        {
+          "value": "line",
+          "label": "Line"
+        },
+        {
+          "value": "clock",
+          "label": "Clock too"
+        },
+        {
+          "value": "dark",
+          "label": "Nothing"
+        }
+      ]
+    },
+    "dim": {
+      "type": "boolean",
+      "label": "Dim at night",
+      "description": "Sets the bar to its lowest brightness while the night runs, and puts your setting back in the morning or when you leave the app.",
+      "default": true
+    },
+    "tags": {
+      "type": "string",
+      "label": "What woke you",
+      "description": "Up to 5 reasons to pick with the wheel just after a press, separated by commas, up to 8 letters each. Empty: Child, Pets, Bathroom, Noise, Other.",
+      "max_length": 48,
+      "default": ""
+    },
+    "sound": {
+      "type": "boolean",
+      "label": "Tap sound",
+      "description": "Soft sounds: a click when a tap is logged, two notes at good morning, and a low note at the first and last page.",
+      "default": false
+    },
+    "hour24": {
+      "type": "boolean",
+      "label": "24-hour clock",
+      "default": false
+    },
+    "show_tips": {
+      "type": "enum",
+      "label": "Show tips",
+      "description": "Once: the tips show the first time the app opens. Always: they show every time it opens.",
+      "default": "once",
+      "options": [
+        {
+          "value": "once",
+          "label": "Once"
+        },
+        {
+          "value": "always",
+          "label": "Always"
+        }
+      ]
+    }
+  }
+}
